@@ -1,4 +1,4 @@
-# ✈️ Human Factors in Aviation Safety using NLP
+#  Human Factors in Aviation Safety using NLP
 
 ## 📄 Research Paper
 
